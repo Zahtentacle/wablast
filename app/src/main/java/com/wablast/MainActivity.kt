@@ -1,0 +1,1 @@
+package com.wablast; import android.os.*; import android.webkit.*; import androidx.appcompat.app.*; class MainActivity:AppCompatActivity(){ override fun onCreate(b:Bundle?){ super.onCreate(b); val w=WebView(this); setContentView(w); w.settings.javaScriptEnabled=true; w.addJavascriptInterface(AndroidBridge(this),'Android'); w.loadUrl('file:///android_asset/index.html'); }}

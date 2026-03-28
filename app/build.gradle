@@ -1,0 +1,1 @@
+plugins{ id 'com.android.application'; id 'org.jetbrains.kotlin.android'} android{ namespace 'com.wablast'; compileSdk 34; defaultConfig{ applicationId 'com.wablast'; minSdk 24; targetSdk 34 }}
